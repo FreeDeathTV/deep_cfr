@@ -1,0 +1,9 @@
+[package]
+name = "deep_cfr_solver"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "run_benchmarks"
+path = "solver/benchmark.rs"
+[dependencies]
